@@ -1,5 +1,3 @@
-pocket-sockets / [Exports](modules.md)
-
 # pocket-sockets
 
 A powerful and smooth sockets library for browser and _Node.js_, support for both _WebSockets_ and regular _TCP_ sockets.  

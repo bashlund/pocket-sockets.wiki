@@ -1,9 +1,5 @@
-[pocket-sockets](README.md) / Exports
-
 # pocket-sockets
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [TCPClient](classes/TCPClient.md)

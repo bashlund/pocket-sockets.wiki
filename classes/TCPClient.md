@@ -1,5 +1,3 @@
-[pocket-sockets](../README.md) / [Exports](../modules.md) / TCPClient
-
 # Class: TCPClient
 
 TCP client socket implementation.
@@ -9,47 +7,6 @@ TCP client socket implementation.
 - `AbstractClient`
 
   ↳ **`TCPClient`**
-
-## Table of contents
-
-### Constructors
-
-- [constructor](TCPClient.md#constructor)
-
-### Properties
-
-- [clientOptions](TCPClient.md#clientoptions)
-- [eventHandlers](TCPClient.md#eventhandlers)
-- [isClosed](TCPClient.md#isclosed)
-- [socket](TCPClient.md#socket)
-
-### Methods
-
-- [close](TCPClient.md#close)
-- [connect](TCPClient.md#connect)
-- [error](TCPClient.md#error)
-- [getLocalAddress](TCPClient.md#getlocaladdress)
-- [getLocalPort](TCPClient.md#getlocalport)
-- [getRemoteAddress](TCPClient.md#getremoteaddress)
-- [getRemotePort](TCPClient.md#getremoteport)
-- [offClose](TCPClient.md#offclose)
-- [offConnect](TCPClient.md#offconnect)
-- [offData](TCPClient.md#offdata)
-- [offError](TCPClient.md#offerror)
-- [onClose](TCPClient.md#onclose)
-- [onConnect](TCPClient.md#onconnect)
-- [onData](TCPClient.md#ondata)
-- [onError](TCPClient.md#onerror)
-- [send](TCPClient.md#send)
-- [sendString](TCPClient.md#sendstring)
-- [socketClose](TCPClient.md#socketclose)
-- [socketClosed](TCPClient.md#socketclosed)
-- [socketConnect](TCPClient.md#socketconnect)
-- [socketConnected](TCPClient.md#socketconnected)
-- [socketData](TCPClient.md#socketdata)
-- [socketError](TCPClient.md#socketerror)
-- [socketHook](TCPClient.md#sockethook)
-- [socketSend](TCPClient.md#socketsend)
 
 ## Constructors
 
@@ -70,7 +27,7 @@ AbstractClient.constructor
 
 #### Defined in
 
-[TCPClient.ts:14](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L14)
+[TCPClient.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L14)
 
 ## Properties
 
@@ -84,7 +41,7 @@ AbstractClient.clientOptions
 
 #### Defined in
 
-[AbstractClient.ts:10](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L10)
+[AbstractClient.ts:10](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L10)
 
 ___
 
@@ -102,7 +59,7 @@ AbstractClient.eventHandlers
 
 #### Defined in
 
-[AbstractClient.ts:11](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L11)
+[AbstractClient.ts:11](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L11)
 
 ___
 
@@ -116,7 +73,7 @@ AbstractClient.isClosed
 
 #### Defined in
 
-[AbstractClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L12)
+[AbstractClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L12)
 
 ___
 
@@ -126,7 +83,7 @@ ___
 
 #### Defined in
 
-[TCPClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L12)
+[TCPClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L12)
 
 ## Methods
 
@@ -146,7 +103,7 @@ AbstractClient.close
 
 #### Defined in
 
-[AbstractClient.ts:58](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L58)
+[AbstractClient.ts:58](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L58)
 
 ___
 
@@ -166,7 +123,7 @@ AbstractClient.connect
 
 #### Defined in
 
-[AbstractClient.ts:24](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L24)
+[AbstractClient.ts:24](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L24)
 
 ___
 
@@ -186,7 +143,7 @@ ___
 
 #### Defined in
 
-[TCPClient.ts:133](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L133)
+[TCPClient.ts:133](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L133)
 
 ___
 
@@ -206,7 +163,7 @@ AbstractClient.getLocalAddress
 
 #### Defined in
 
-[TCPClient.ts:26](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L26)
+[TCPClient.ts:26](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L26)
 
 ___
 
@@ -226,7 +183,7 @@ AbstractClient.getLocalPort
 
 #### Defined in
 
-[TCPClient.ts:53](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L53)
+[TCPClient.ts:53](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L53)
 
 ___
 
@@ -246,7 +203,7 @@ AbstractClient.getRemoteAddress
 
 #### Defined in
 
-[TCPClient.ts:35](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L35)
+[TCPClient.ts:35](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L35)
 
 ___
 
@@ -266,7 +223,7 @@ AbstractClient.getRemotePort
 
 #### Defined in
 
-[TCPClient.ts:44](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L44)
+[TCPClient.ts:44](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L44)
 
 ___
 
@@ -292,7 +249,7 @@ AbstractClient.offClose
 
 #### Defined in
 
-[AbstractClient.ts:141](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L141)
+[AbstractClient.ts:141](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L141)
 
 ___
 
@@ -318,7 +275,7 @@ AbstractClient.offConnect
 
 #### Defined in
 
-[AbstractClient.ts:121](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L121)
+[AbstractClient.ts:121](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L121)
 
 ___
 
@@ -344,7 +301,7 @@ AbstractClient.offData
 
 #### Defined in
 
-[AbstractClient.ts:101](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L101)
+[AbstractClient.ts:101](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L101)
 
 ___
 
@@ -370,7 +327,7 @@ AbstractClient.offError
 
 #### Defined in
 
-[AbstractClient.ts:82](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L82)
+[AbstractClient.ts:82](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L82)
 
 ___
 
@@ -396,7 +353,7 @@ AbstractClient.onClose
 
 #### Defined in
 
-[AbstractClient.ts:131](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L131)
+[AbstractClient.ts:131](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L131)
 
 ___
 
@@ -422,7 +379,7 @@ AbstractClient.onConnect
 
 #### Defined in
 
-[AbstractClient.ts:111](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L111)
+[AbstractClient.ts:111](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L111)
 
 ___
 
@@ -448,7 +405,7 @@ AbstractClient.onData
 
 #### Defined in
 
-[AbstractClient.ts:91](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L91)
+[AbstractClient.ts:91](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L91)
 
 ___
 
@@ -474,7 +431,7 @@ AbstractClient.onError
 
 #### Defined in
 
-[AbstractClient.ts:72](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L72)
+[AbstractClient.ts:72](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L72)
 
 ___
 
@@ -502,7 +459,7 @@ AbstractClient.send
 
 #### Defined in
 
-[AbstractClient.ts:43](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L43)
+[AbstractClient.ts:43](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L43)
 
 ___
 
@@ -528,7 +485,7 @@ AbstractClient.sendString
 
 #### Defined in
 
-[AbstractClient.ts:33](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L33)
+[AbstractClient.ts:33](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L33)
 
 ___
 
@@ -548,7 +505,7 @@ AbstractClient.socketClose
 
 #### Defined in
 
-[TCPClient.ts:127](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L127)
+[TCPClient.ts:127](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L127)
 
 ___
 
@@ -574,7 +531,7 @@ AbstractClient.socketClosed
 
 #### Defined in
 
-[AbstractClient.ts:199](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L199)
+[AbstractClient.ts:199](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L199)
 
 ___
 
@@ -594,7 +551,7 @@ AbstractClient.socketConnect
 
 #### Defined in
 
-[TCPClient.ts:62](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L62)
+[TCPClient.ts:62](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L62)
 
 ___
 
@@ -614,7 +571,7 @@ AbstractClient.socketConnected
 
 #### Defined in
 
-[AbstractClient.ts:222](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L222)
+[AbstractClient.ts:222](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L222)
 
 ___
 
@@ -640,7 +597,7 @@ AbstractClient.socketData
 
 #### Defined in
 
-[AbstractClient.ts:210](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L210)
+[AbstractClient.ts:210](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L210)
 
 ___
 
@@ -666,7 +623,7 @@ AbstractClient.socketError
 
 #### Defined in
 
-[AbstractClient.ts:232](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/AbstractClient.ts#L232)
+[AbstractClient.ts:232](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L232)
 
 ___
 
@@ -686,7 +643,7 @@ AbstractClient.socketHook
 
 #### Defined in
 
-[TCPClient.ts:104](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L104)
+[TCPClient.ts:104](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L104)
 
 ___
 
@@ -712,4 +669,4 @@ AbstractClient.socketSend
 
 #### Defined in
 
-[TCPClient.ts:118](https://github.com/bashlund/pocket-sockets/blob/675b10f/src/TCPClient.ts#L118)
+[TCPClient.ts:118](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L118)
