@@ -1,45 +1,30 @@
-# Class: TCPClient
+# Class: AbstractClient
 
-[TCPClient](../modules/TCPClient.md).TCPClient
+Class for wrapping a socket (TCP, Websocket or Virtual) under a common interface.
 
-TCP client socket implementation.
-
-## Hierarchy
-
-- [`AbstractClient`](AbstractClient.AbstractClient-1.md)
-
-  ↳ **`TCPClient`**
+Socket specific functions need to be overridden/implemented in dervived classes.
 
 ## Constructors
 
 ### constructor
 
-• **new TCPClient**(`clientOptions`, `socket?`)
+• **new AbstractClient**(`clientOptions`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `clientOptions` | [`ClientOptions`](../modules/types.md#clientoptions) |
-| `socket?` | `Socket` |
-
-#### Overrides
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[constructor](AbstractClient.AbstractClient-1.md#constructor)
+| `clientOptions` | `ClientOptions` |
 
 #### Defined in
 
-[TCPClient.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L14)
+[AbstractClient.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L14)
 
 ## Properties
 
 ### clientOptions
 
-• `Optional` **clientOptions**: [`ClientOptions`](../modules/types.md#clientoptions)
-
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[clientOptions](AbstractClient.AbstractClient-1.md#clientoptions)
+• `Optional` **clientOptions**: `ClientOptions`
 
 #### Defined in
 
@@ -55,10 +40,6 @@ ___
 
 ▪ [key: `string`]: [`Function`[], (`Buffer` \| `undefined`)[]]
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[eventHandlers](AbstractClient.AbstractClient-1.md#eventhandlers)
-
 #### Defined in
 
 [AbstractClient.ts:11](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L11)
@@ -69,23 +50,9 @@ ___
 
 • **isClosed**: `boolean`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[isClosed](AbstractClient.AbstractClient-1.md#isclosed)
-
 #### Defined in
 
 [AbstractClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L12)
-
-___
-
-### socket
-
-• `Optional` **socket**: `Socket`
-
-#### Defined in
-
-[TCPClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L12)
 
 ## Methods
 
@@ -98,10 +65,6 @@ Close socket.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[close](AbstractClient.AbstractClient-1.md#close)
 
 #### Defined in
 
@@ -119,33 +82,9 @@ Connect to server.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[connect](AbstractClient.AbstractClient-1.md#connect)
-
 #### Defined in
 
 [AbstractClient.ts:24](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L24)
-
-___
-
-### error
-
-▸ `Private` **error**(`error`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `error` | `Error` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[TCPClient.ts:133](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L133)
 
 ___
 
@@ -157,15 +96,9 @@ ___
 
 `undefined` \| `string`
 
-local IP address
-
-#### Overrides
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getLocalAddress](AbstractClient.AbstractClient-1.md#getlocaladdress)
-
 #### Defined in
 
-[TCPClient.ts:26](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L26)
+[AbstractClient.ts:145](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L145)
 
 ___
 
@@ -177,15 +110,9 @@ ___
 
 `undefined` \| `number`
 
-local port
-
-#### Overrides
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getLocalPort](AbstractClient.AbstractClient-1.md#getlocalport)
-
 #### Defined in
 
-[TCPClient.ts:53](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L53)
+[AbstractClient.ts:160](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L160)
 
 ___
 
@@ -197,15 +124,9 @@ ___
 
 `undefined` \| `string`
 
-remote IP address
-
-#### Overrides
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getRemoteAddress](AbstractClient.AbstractClient-1.md#getremoteaddress)
-
 #### Defined in
 
-[TCPClient.ts:35](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L35)
+[AbstractClient.ts:150](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L150)
 
 ___
 
@@ -217,15 +138,32 @@ ___
 
 `undefined` \| `number`
 
-remote port
+#### Defined in
 
-#### Overrides
+[AbstractClient.ts:155](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L155)
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getRemotePort](AbstractClient.AbstractClient-1.md#getremoteport)
+___
+
+### off
+
+▸ `Private` **off**(`event`, `fn`): `void`
+
+Base off event procedure responsible for removing a callback from the list of event handlers.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `event` | `string` | event name. |
+| `fn` | `Function` | callback. |
+
+#### Returns
+
+`void`
 
 #### Defined in
 
-[TCPClient.ts:44](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L44)
+[AbstractClient.ts:243](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L243)
 
 ___
 
@@ -244,10 +182,6 @@ Unhook handler for close event.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offClose](AbstractClient.AbstractClient-1.md#offclose)
 
 #### Defined in
 
@@ -271,10 +205,6 @@ Unhook handler for connection event.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offConnect](AbstractClient.AbstractClient-1.md#offconnect)
-
 #### Defined in
 
 [AbstractClient.ts:121](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L121)
@@ -296,10 +226,6 @@ Unhook handler for incoming data.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offData](AbstractClient.AbstractClient-1.md#offdata)
 
 #### Defined in
 
@@ -323,13 +249,32 @@ Unhook handler for socket errors.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offError](AbstractClient.AbstractClient-1.md#offerror)
-
 #### Defined in
 
 [AbstractClient.ts:82](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L82)
+
+___
+
+### on
+
+▸ `Private` **on**(`event`, `fn`): `void`
+
+Base on event procedure responsible for adding a callback to the list of event handlers.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `event` | `string` | event name. |
+| `fn` | `Function` | callback. |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[AbstractClient.ts:258](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L258)
 
 ___
 
@@ -348,10 +293,6 @@ User hook for close event.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onClose](AbstractClient.AbstractClient-1.md#onclose)
 
 #### Defined in
 
@@ -375,10 +316,6 @@ User hook for connection event.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onConnect](AbstractClient.AbstractClient-1.md#onconnect)
-
 #### Defined in
 
 [AbstractClient.ts:111](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L111)
@@ -401,10 +338,6 @@ User hook for incoming data.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onData](AbstractClient.AbstractClient-1.md#ondata)
-
 #### Defined in
 
 [AbstractClient.ts:91](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L91)
@@ -426,10 +359,6 @@ User hook for socket errors.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onError](AbstractClient.AbstractClient-1.md#onerror)
 
 #### Defined in
 
@@ -455,10 +384,6 @@ Send buffer on socket.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[send](AbstractClient.AbstractClient-1.md#send)
-
 #### Defined in
 
 [AbstractClient.ts:43](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L43)
@@ -481,10 +406,6 @@ Send string on socket.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[sendString](AbstractClient.AbstractClient-1.md#sendstring)
-
 #### Defined in
 
 [AbstractClient.ts:33](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L33)
@@ -495,19 +416,15 @@ ___
 
 ▸ `Protected` **socketClose**(): `void`
 
-Defines the steps to be performed during close.
+Socket-specific close procedure.
 
 #### Returns
 
 `void`
 
-#### Overrides
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketClose](AbstractClient.AbstractClient-1.md#socketclose)
-
 #### Defined in
 
-[TCPClient.ts:127](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L127)
+[AbstractClient.ts:192](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L192)
 
 ___
 
@@ -527,10 +444,6 @@ Base close event procedure responsible for triggering the close event.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketClosed](AbstractClient.AbstractClient-1.md#socketclosed)
-
 #### Defined in
 
 [AbstractClient.ts:199](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L199)
@@ -541,19 +454,17 @@ ___
 
 ▸ `Protected` **socketConnect**(): `void`
 
-Specifies how the socket gets initialized and created, then establishes a connection.
+Create the socket object and initiate a connection.
+This only done for initiating client sockets.
+A server listener socket client is already connected and must be passed in the constructor.
 
 #### Returns
 
 `void`
 
-#### Overrides
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketConnect](AbstractClient.AbstractClient-1.md#socketconnect)
-
 #### Defined in
 
-[TCPClient.ts:62](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L62)
+[AbstractClient.ts:170](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L170)
 
 ___
 
@@ -566,10 +477,6 @@ Base connect event procedure responsible for triggering the connect event.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketConnected](AbstractClient.AbstractClient-1.md#socketconnected)
 
 #### Defined in
 
@@ -593,10 +500,6 @@ Base data event procedure responsible for triggering the data event.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketData](AbstractClient.AbstractClient-1.md#socketdata)
-
 #### Defined in
 
 [AbstractClient.ts:210](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L210)
@@ -619,10 +522,6 @@ Base error event procedure responsible for triggering the error event.
 
 `void`
 
-#### Inherited from
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketError](AbstractClient.AbstractClient-1.md#socketerror)
-
 #### Defined in
 
 [AbstractClient.ts:232](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L232)
@@ -633,19 +532,15 @@ ___
 
 ▸ `Protected` **socketHook**(): `void`
 
-Specifies hooks to be called as part of the connect procedure.
+Hook events on the socket.
 
 #### Returns
 
 `void`
 
-#### Overrides
-
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketHook](AbstractClient.AbstractClient-1.md#sockethook)
-
 #### Defined in
 
-[TCPClient.ts:104](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L104)
+[AbstractClient.ts:177](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L177)
 
 ___
 
@@ -653,22 +548,43 @@ ___
 
 ▸ `Protected` **socketSend**(`buffer`): `void`
 
-Defines how data gets written to the socket.
+Send the given buffer on socket.
+Socket specific implementation.
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `buffer` | `Buffer` | data to be sent |
+| Name | Type |
+| :------ | :------ |
+| `buffer` | `Buffer` |
 
 #### Returns
 
 `void`
 
-#### Overrides
+#### Defined in
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketSend](AbstractClient.AbstractClient-1.md#socketsend)
+[AbstractClient.ts:185](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L185)
+
+___
+
+### triggerEvent
+
+▸ `Private` **triggerEvent**(`event`, `data?`, `doBuffer?`): `void`
+
+Trigger event calls the appropriate handler based on the event name.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `event` | `string` | `undefined` | event name. |
+| `data?` | `any` | `undefined` | - |
+| `doBuffer` | `boolean` | `false` | - |
+
+#### Returns
+
+`void`
 
 #### Defined in
 
-[TCPClient.ts:118](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L118)
+[AbstractClient.ts:280](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L280)

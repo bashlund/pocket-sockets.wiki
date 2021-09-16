@@ -1,12 +1,10 @@
 # Class: TCPServer
 
-[TCPServer](../modules/TCPServer.md).TCPServer
-
 TCP server implementation.
 
 ## Hierarchy
 
-- [`AbstractServer`](AbstractServer.AbstractServer-1.md)
+- `AbstractServer`
 
   ↳ **`TCPServer`**
 
@@ -20,11 +18,11 @@ TCP server implementation.
 
 | Name | Type |
 | :------ | :------ |
-| `serverOptions` | [`ServerOptions`](../modules/types.md#serveroptions) |
+| `serverOptions` | `ServerOptions` |
 
 #### Overrides
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[constructor](AbstractServer.AbstractServer-1.md#constructor)
+AbstractServer.constructor
 
 #### Defined in
 
@@ -34,11 +32,11 @@ TCP server implementation.
 
 ### clients
 
-• **clients**: [`AbstractClient`](AbstractClient.AbstractClient-1.md)[]
+• **clients**: `AbstractClient`[]
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[clients](AbstractServer.AbstractServer-1.md#clients)
+AbstractServer.clients
 
 #### Defined in
 
@@ -56,7 +54,7 @@ ___
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[eventHandlers](AbstractServer.AbstractServer-1.md#eventhandlers)
+AbstractServer.eventHandlers
 
 #### Defined in
 
@@ -70,7 +68,7 @@ ___
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[isClosed](AbstractServer.AbstractServer-1.md#isclosed)
+AbstractServer.isClosed
 
 #### Defined in
 
@@ -90,11 +88,11 @@ ___
 
 ### serverOptions
 
-• **serverOptions**: [`ServerOptions`](../modules/types.md#serveroptions)
+• **serverOptions**: `ServerOptions`
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[serverOptions](AbstractServer.AbstractServer-1.md#serveroptions)
+AbstractServer.serverOptions
 
 #### Defined in
 
@@ -112,7 +110,7 @@ Performs all operations involved in registering a new client connection.
 
 | Name | Type |
 | :------ | :------ |
-| `client` | [`AbstractClient`](AbstractClient.AbstractClient-1.md) |
+| `client` | `AbstractClient` |
 
 #### Returns
 
@@ -120,7 +118,7 @@ Performs all operations involved in registering a new client connection.
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[addClient](AbstractServer.AbstractServer-1.md#addclient)
+AbstractServer.addClient
 
 #### Defined in
 
@@ -160,7 +158,7 @@ Close listener and all accepted socket clients.
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[close](AbstractServer.AbstractServer-1.md#close)
+AbstractServer.close
 
 #### Defined in
 
@@ -200,7 +198,7 @@ Listens for connections and yields connected client sockets.
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[listen](AbstractServer.AbstractServer-1.md#listen)
+AbstractServer.listen
 
 #### Defined in
 
@@ -226,7 +224,7 @@ Event handler triggered when server has closed together with all its client sock
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[onClose](AbstractServer.AbstractServer-1.md#onclose)
+AbstractServer.onClose
 
 #### Defined in
 
@@ -254,7 +252,7 @@ A Client object is passed as argument to fn() of the instance type this.SocketCl
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[onConnection](AbstractServer.AbstractServer-1.md#onconnection)
+AbstractServer.onConnection
 
 #### Defined in
 
@@ -282,7 +280,7 @@ An error object is passed as argument to fn().
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[onError](AbstractServer.AbstractServer-1.md#onerror)
+AbstractServer.onError
 
 #### Defined in
 
@@ -294,16 +292,13 @@ ___
 
 ▸ `Protected` **serverClose**(): `void`
 
-Close the server.
-Override as necessary.
-
 #### Returns
 
 `void`
 
 #### Overrides
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[serverClose](AbstractServer.AbstractServer-1.md#serverclose)
+AbstractServer.serverClose
 
 #### Defined in
 
@@ -323,7 +318,7 @@ Internal close event implementation.
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[serverClosed](AbstractServer.AbstractServer-1.md#serverclosed)
+AbstractServer.serverClosed
 
 #### Defined in
 
@@ -343,7 +338,7 @@ Specifies how the server gets initialized, then creates the server with the spec
 
 #### Overrides
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[serverCreate](AbstractServer.AbstractServer-1.md#servercreate)
+AbstractServer.serverCreate
 
 #### Defined in
 
@@ -369,7 +364,7 @@ Internal error event implementation.
 
 #### Inherited from
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[serverError](AbstractServer.AbstractServer-1.md#servererror)
+AbstractServer.serverError
 
 #### Defined in
 
@@ -390,7 +385,7 @@ Assumes the server is instantiated during object creation.
 
 #### Overrides
 
-[AbstractServer](AbstractServer.AbstractServer-1.md).[serverListen](AbstractServer.AbstractServer-1.md#serverlisten)
+AbstractServer.serverListen
 
 #### Defined in
 

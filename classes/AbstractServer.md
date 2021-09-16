@@ -1,18 +1,8 @@
 # Class: AbstractServer
 
-[AbstractServer](../modules/AbstractServer.md).AbstractServer
-
 Boilerplate for creating and wrapping a server socket listener (TCP or Websocket) under a common interface.
 
 Socket specific functions need to be overridden/implemented.
-
-## Hierarchy
-
-- **`AbstractServer`**
-
-  ↳ [`TCPServer`](TCPServer.TCPServer-1.md)
-
-  ↳ [`WSServer`](WSServer.WSServer-1.md)
 
 ## Constructors
 
@@ -24,7 +14,7 @@ Socket specific functions need to be overridden/implemented.
 
 | Name | Type |
 | :------ | :------ |
-| `serverOptions` | [`ServerOptions`](../modules/types.md#serveroptions) |
+| `serverOptions` | `ServerOptions` |
 
 #### Defined in
 
@@ -34,7 +24,7 @@ Socket specific functions need to be overridden/implemented.
 
 ### clients
 
-• **clients**: [`AbstractClient`](AbstractClient.AbstractClient-1.md)[]
+• **clients**: `AbstractClient`[]
 
 #### Defined in
 
@@ -68,7 +58,7 @@ ___
 
 ### serverOptions
 
-• **serverOptions**: [`ServerOptions`](../modules/types.md#serveroptions)
+• **serverOptions**: `ServerOptions`
 
 #### Defined in
 
@@ -86,7 +76,7 @@ Performs all operations involved in registering a new client connection.
 
 | Name | Type |
 | :------ | :------ |
-| `client` | [`AbstractClient`](AbstractClient.AbstractClient-1.md) |
+| `client` | `AbstractClient` |
 
 #### Returns
 
@@ -233,7 +223,7 @@ Performs all operations involved in removing an existing client registration.
 
 | Name | Type |
 | :------ | :------ |
-| `client` | [`AbstractClient`](AbstractClient.AbstractClient-1.md) |
+| `client` | `AbstractClient` |
 
 #### Returns
 

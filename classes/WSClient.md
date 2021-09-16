@@ -1,12 +1,10 @@
 # Class: WSClient
 
-[WSClient](../modules/WSClient.md).WSClient
-
 WebSocket client implementation.
 
 ## Hierarchy
 
-- [`AbstractClient`](AbstractClient.AbstractClient-1.md)
+- `AbstractClient`
 
   ↳ **`WSClient`**
 
@@ -20,12 +18,12 @@ WebSocket client implementation.
 
 | Name | Type |
 | :------ | :------ |
-| `clientOptions` | [`ClientOptions`](../modules/types.md#clientoptions) |
+| `clientOptions` | `ClientOptions` |
 | `socket?` | `WebSocket` |
 
 #### Overrides
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[constructor](AbstractClient.AbstractClient-1.md#constructor)
+AbstractClient.constructor
 
 #### Defined in
 
@@ -35,11 +33,11 @@ WebSocket client implementation.
 
 ### clientOptions
 
-• `Optional` **clientOptions**: [`ClientOptions`](../modules/types.md#clientoptions)
+• `Optional` **clientOptions**: `ClientOptions`
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[clientOptions](AbstractClient.AbstractClient-1.md#clientoptions)
+AbstractClient.clientOptions
 
 #### Defined in
 
@@ -57,7 +55,7 @@ ___
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[eventHandlers](AbstractClient.AbstractClient-1.md#eventhandlers)
+AbstractClient.eventHandlers
 
 #### Defined in
 
@@ -71,7 +69,7 @@ ___
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[isClosed](AbstractClient.AbstractClient-1.md#isclosed)
+AbstractClient.isClosed
 
 #### Defined in
 
@@ -101,7 +99,7 @@ Close socket.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[close](AbstractClient.AbstractClient-1.md#close)
+AbstractClient.close
 
 #### Defined in
 
@@ -121,7 +119,7 @@ Connect to server.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[connect](AbstractClient.AbstractClient-1.md#connect)
+AbstractClient.connect
 
 #### Defined in
 
@@ -159,7 +157,7 @@ ___
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getLocalAddress](AbstractClient.AbstractClient-1.md#getlocaladdress)
+AbstractClient.getLocalAddress
 
 #### Defined in
 
@@ -177,7 +175,7 @@ ___
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getLocalPort](AbstractClient.AbstractClient-1.md#getlocalport)
+AbstractClient.getLocalPort
 
 #### Defined in
 
@@ -195,7 +193,7 @@ ___
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getRemoteAddress](AbstractClient.AbstractClient-1.md#getremoteaddress)
+AbstractClient.getRemoteAddress
 
 #### Defined in
 
@@ -213,7 +211,7 @@ ___
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[getRemotePort](AbstractClient.AbstractClient-1.md#getremoteport)
+AbstractClient.getRemotePort
 
 #### Defined in
 
@@ -239,7 +237,7 @@ Unhook handler for close event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offClose](AbstractClient.AbstractClient-1.md#offclose)
+AbstractClient.offClose
 
 #### Defined in
 
@@ -265,7 +263,7 @@ Unhook handler for connection event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offConnect](AbstractClient.AbstractClient-1.md#offconnect)
+AbstractClient.offConnect
 
 #### Defined in
 
@@ -291,7 +289,7 @@ Unhook handler for incoming data.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offData](AbstractClient.AbstractClient-1.md#offdata)
+AbstractClient.offData
 
 #### Defined in
 
@@ -317,7 +315,7 @@ Unhook handler for socket errors.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[offError](AbstractClient.AbstractClient-1.md#offerror)
+AbstractClient.offError
 
 #### Defined in
 
@@ -343,7 +341,7 @@ User hook for close event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onClose](AbstractClient.AbstractClient-1.md#onclose)
+AbstractClient.onClose
 
 #### Defined in
 
@@ -369,7 +367,7 @@ User hook for connection event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onConnect](AbstractClient.AbstractClient-1.md#onconnect)
+AbstractClient.onConnect
 
 #### Defined in
 
@@ -395,7 +393,7 @@ User hook for incoming data.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onData](AbstractClient.AbstractClient-1.md#ondata)
+AbstractClient.onData
 
 #### Defined in
 
@@ -421,7 +419,7 @@ User hook for socket errors.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[onError](AbstractClient.AbstractClient-1.md#onerror)
+AbstractClient.onError
 
 #### Defined in
 
@@ -449,7 +447,7 @@ Send buffer on socket.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[send](AbstractClient.AbstractClient-1.md#send)
+AbstractClient.send
 
 #### Defined in
 
@@ -475,7 +473,7 @@ Send string on socket.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[sendString](AbstractClient.AbstractClient-1.md#sendstring)
+AbstractClient.sendString
 
 #### Defined in
 
@@ -495,7 +493,7 @@ Defines the steps to be performed during close.
 
 #### Overrides
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketClose](AbstractClient.AbstractClient-1.md#socketclose)
+AbstractClient.socketClose
 
 #### Defined in
 
@@ -521,7 +519,7 @@ Base close event procedure responsible for triggering the close event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketClosed](AbstractClient.AbstractClient-1.md#socketclosed)
+AbstractClient.socketClosed
 
 #### Defined in
 
@@ -541,7 +539,7 @@ Specifies how the socket gets initialized and created, then establishes a connec
 
 #### Overrides
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketConnect](AbstractClient.AbstractClient-1.md#socketconnect)
+AbstractClient.socketConnect
 
 #### Defined in
 
@@ -561,7 +559,7 @@ Base connect event procedure responsible for triggering the connect event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketConnected](AbstractClient.AbstractClient-1.md#socketconnected)
+AbstractClient.socketConnected
 
 #### Defined in
 
@@ -587,7 +585,7 @@ Base data event procedure responsible for triggering the data event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketData](AbstractClient.AbstractClient-1.md#socketdata)
+AbstractClient.socketData
 
 #### Defined in
 
@@ -613,7 +611,7 @@ Base error event procedure responsible for triggering the error event.
 
 #### Inherited from
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketError](AbstractClient.AbstractClient-1.md#socketerror)
+AbstractClient.socketError
 
 #### Defined in
 
@@ -633,7 +631,7 @@ Specifies hooks to be called as part of the connect procedure.
 
 #### Overrides
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketHook](AbstractClient.AbstractClient-1.md#sockethook)
+AbstractClient.socketHook
 
 #### Defined in
 
@@ -659,7 +657,7 @@ Defines how data gets written to the socket.
 
 #### Overrides
 
-[AbstractClient](AbstractClient.AbstractClient-1.md).[socketSend](AbstractClient.AbstractClient-1.md#socketsend)
+AbstractClient.socketSend
 
 #### Defined in
 
