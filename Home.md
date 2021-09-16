@@ -40,7 +40,7 @@ client.onConnect( () => {
 });
 ```
 
-For complete examples, please refer to the files under the _./example_ directory.
+For complete examples, please refer to the files under the [./example](https://github.com/bashlund/pocket-sockets/tree/main/example) directory.
 
 ## Reference
 Code documentation and API references are available in the official [Wiki](https://github.com/bashlund/pocket-sockets/wiki): [https://github.com/bashlund/pocket-sockets/wiki](https://github.com/bashlund/pocket-sockets/wiki).
