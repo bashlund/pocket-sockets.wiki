@@ -1,4 +1,4 @@
-# Class: AbstractServer
+# Class: Server
 
 Boilerplate for creating and wrapping a server socket listener (TCP or Websocket) under a common interface.
 
@@ -8,7 +8,7 @@ Socket specific functions need to be overridden/implemented.
 
 ### constructor
 
-• **new AbstractServer**(`serverOptions`)
+• **new Server**(`serverOptions`)
 
 #### Parameters
 
@@ -18,17 +18,17 @@ Socket specific functions need to be overridden/implemented.
 
 #### Defined in
 
-[AbstractServer.ts:17](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L17)
+[Server.ts:17](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L17)
 
 ## Properties
 
 ### clients
 
-• **clients**: `AbstractClient`[]
+• **clients**: `Client`[]
 
 #### Defined in
 
-[AbstractServer.ts:15](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L15)
+[Server.ts:15](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L15)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[AbstractServer.ts:13](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L13)
+[Server.ts:13](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L13)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[AbstractServer.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L14)
+[Server.ts:14](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L14)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[AbstractServer.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L12)
+[Server.ts:12](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L12)
 
 ## Methods
 
@@ -76,7 +76,7 @@ Performs all operations involved in registering a new client connection.
 
 | Name | Type |
 | :------ | :------ |
-| `client` | `AbstractClient` |
+| `client` | `Client` |
 
 #### Returns
 
@@ -84,7 +84,7 @@ Performs all operations involved in registering a new client connection.
 
 #### Defined in
 
-[AbstractServer.ts:119](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L119)
+[Server.ts:119](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L119)
 
 ___
 
@@ -100,7 +100,7 @@ Close listener and all accepted socket clients.
 
 #### Defined in
 
-[AbstractServer.ts:35](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L35)
+[Server.ts:35](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L35)
 
 ___
 
@@ -116,7 +116,7 @@ Listens for connections and yields connected client sockets.
 
 #### Defined in
 
-[AbstractServer.ts:28](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L28)
+[Server.ts:28](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L28)
 
 ___
 
@@ -139,7 +139,7 @@ Internal event implementation.
 
 #### Defined in
 
-[AbstractServer.ts:143](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L143)
+[Server.ts:143](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L143)
 
 ___
 
@@ -161,7 +161,7 @@ Event handler triggered when server has closed together with all its client sock
 
 #### Defined in
 
-[AbstractServer.ts:71](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L71)
+[Server.ts:71](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L71)
 
 ___
 
@@ -185,7 +185,7 @@ A Client object is passed as argument to fn() of the instance type this.SocketCl
 
 #### Defined in
 
-[AbstractServer.ts:51](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L51)
+[Server.ts:51](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L51)
 
 ___
 
@@ -209,7 +209,7 @@ An error object is passed as argument to fn().
 
 #### Defined in
 
-[AbstractServer.ts:62](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L62)
+[Server.ts:62](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L62)
 
 ___
 
@@ -223,7 +223,7 @@ Performs all operations involved in removing an existing client registration.
 
 | Name | Type |
 | :------ | :------ |
-| `client` | `AbstractClient` |
+| `client` | `Client` |
 
 #### Returns
 
@@ -231,7 +231,7 @@ Performs all operations involved in removing an existing client registration.
 
 #### Defined in
 
-[AbstractServer.ts:130](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L130)
+[Server.ts:130](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L130)
 
 ___
 
@@ -248,7 +248,7 @@ Override as necessary.
 
 #### Defined in
 
-[AbstractServer.ts:93](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L93)
+[Server.ts:93](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L93)
 
 ___
 
@@ -264,7 +264,7 @@ Internal close event implementation.
 
 #### Defined in
 
-[AbstractServer.ts:109](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L109)
+[Server.ts:109](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L109)
 
 ___
 
@@ -280,7 +280,7 @@ Create the server socket.
 
 #### Defined in
 
-[AbstractServer.ts:78](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L78)
+[Server.ts:78](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L78)
 
 ___
 
@@ -302,7 +302,7 @@ Internal error event implementation.
 
 #### Defined in
 
-[AbstractServer.ts:102](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L102)
+[Server.ts:102](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L102)
 
 ___
 
@@ -318,7 +318,7 @@ Initiate the server listener.
 
 #### Defined in
 
-[AbstractServer.ts:85](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L85)
+[Server.ts:85](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L85)
 
 ___
 
@@ -341,4 +341,4 @@ Internal event trigger implementation.
 
 #### Defined in
 
-[AbstractServer.ts:155](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L155)
+[Server.ts:155](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L155)

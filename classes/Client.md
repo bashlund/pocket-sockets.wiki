@@ -1,4 +1,4 @@
-# Class: AbstractClient
+# Class: Client
 
 Class for wrapping a socket (TCP, Websocket or Virtual) under a common interface.
 
@@ -8,7 +8,7 @@ Socket specific functions need to be overridden/implemented in dervived classes.
 
 ### constructor
 
-• **new AbstractClient**(`clientOptions`)
+• **new Client**(`clientOptions`)
 
 #### Parameters
 
@@ -18,7 +18,7 @@ Socket specific functions need to be overridden/implemented in dervived classes.
 
 #### Defined in
 
-[AbstractClient.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L14)
+[Client.ts:14](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L14)
 
 ## Properties
 
@@ -28,7 +28,7 @@ Socket specific functions need to be overridden/implemented in dervived classes.
 
 #### Defined in
 
-[AbstractClient.ts:10](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L10)
+[Client.ts:10](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L10)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[AbstractClient.ts:11](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L11)
+[Client.ts:11](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L11)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[AbstractClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L12)
+[Client.ts:12](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L12)
 
 ## Methods
 
@@ -68,7 +68,7 @@ Close socket.
 
 #### Defined in
 
-[AbstractClient.ts:58](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L58)
+[Client.ts:58](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L58)
 
 ___
 
@@ -84,7 +84,7 @@ Connect to server.
 
 #### Defined in
 
-[AbstractClient.ts:24](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L24)
+[Client.ts:24](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L24)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[AbstractClient.ts:145](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L145)
+[Client.ts:145](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L145)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[AbstractClient.ts:160](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L160)
+[Client.ts:160](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L160)
 
 ___
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[AbstractClient.ts:150](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L150)
+[Client.ts:150](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L150)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[AbstractClient.ts:155](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L155)
+[Client.ts:155](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L155)
 
 ___
 
@@ -163,7 +163,7 @@ Base off event procedure responsible for removing a callback from the list of ev
 
 #### Defined in
 
-[AbstractClient.ts:243](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L243)
+[Client.ts:243](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L243)
 
 ___
 
@@ -185,7 +185,7 @@ Unhook handler for close event.
 
 #### Defined in
 
-[AbstractClient.ts:141](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L141)
+[Client.ts:141](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L141)
 
 ___
 
@@ -207,7 +207,7 @@ Unhook handler for connection event.
 
 #### Defined in
 
-[AbstractClient.ts:121](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L121)
+[Client.ts:121](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L121)
 
 ___
 
@@ -229,7 +229,7 @@ Unhook handler for incoming data.
 
 #### Defined in
 
-[AbstractClient.ts:101](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L101)
+[Client.ts:101](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L101)
 
 ___
 
@@ -251,7 +251,7 @@ Unhook handler for socket errors.
 
 #### Defined in
 
-[AbstractClient.ts:82](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L82)
+[Client.ts:82](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L82)
 
 ___
 
@@ -274,7 +274,7 @@ Base on event procedure responsible for adding a callback to the list of event h
 
 #### Defined in
 
-[AbstractClient.ts:258](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L258)
+[Client.ts:258](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L258)
 
 ___
 
@@ -296,7 +296,7 @@ User hook for close event.
 
 #### Defined in
 
-[AbstractClient.ts:131](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L131)
+[Client.ts:131](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L131)
 
 ___
 
@@ -318,7 +318,7 @@ User hook for connection event.
 
 #### Defined in
 
-[AbstractClient.ts:111](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L111)
+[Client.ts:111](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L111)
 
 ___
 
@@ -340,7 +340,7 @@ User hook for incoming data.
 
 #### Defined in
 
-[AbstractClient.ts:91](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L91)
+[Client.ts:91](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L91)
 
 ___
 
@@ -362,7 +362,7 @@ User hook for socket errors.
 
 #### Defined in
 
-[AbstractClient.ts:72](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L72)
+[Client.ts:72](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L72)
 
 ___
 
@@ -386,7 +386,7 @@ Send buffer on socket.
 
 #### Defined in
 
-[AbstractClient.ts:43](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L43)
+[Client.ts:43](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L43)
 
 ___
 
@@ -408,7 +408,7 @@ Send string on socket.
 
 #### Defined in
 
-[AbstractClient.ts:33](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L33)
+[Client.ts:33](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L33)
 
 ___
 
@@ -424,7 +424,7 @@ Socket-specific close procedure.
 
 #### Defined in
 
-[AbstractClient.ts:192](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L192)
+[Client.ts:192](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L192)
 
 ___
 
@@ -446,7 +446,7 @@ Base close event procedure responsible for triggering the close event.
 
 #### Defined in
 
-[AbstractClient.ts:199](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L199)
+[Client.ts:199](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L199)
 
 ___
 
@@ -464,7 +464,7 @@ A server listener socket client is already connected and must be passed in the c
 
 #### Defined in
 
-[AbstractClient.ts:170](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L170)
+[Client.ts:170](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L170)
 
 ___
 
@@ -480,7 +480,7 @@ Base connect event procedure responsible for triggering the connect event.
 
 #### Defined in
 
-[AbstractClient.ts:222](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L222)
+[Client.ts:222](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L222)
 
 ___
 
@@ -502,7 +502,7 @@ Base data event procedure responsible for triggering the data event.
 
 #### Defined in
 
-[AbstractClient.ts:210](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L210)
+[Client.ts:210](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L210)
 
 ___
 
@@ -524,7 +524,7 @@ Base error event procedure responsible for triggering the error event.
 
 #### Defined in
 
-[AbstractClient.ts:232](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L232)
+[Client.ts:232](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L232)
 
 ___
 
@@ -540,7 +540,7 @@ Hook events on the socket.
 
 #### Defined in
 
-[AbstractClient.ts:177](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L177)
+[Client.ts:177](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L177)
 
 ___
 
@@ -563,7 +563,7 @@ Socket specific implementation.
 
 #### Defined in
 
-[AbstractClient.ts:185](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L185)
+[Client.ts:185](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L185)
 
 ___
 
@@ -587,4 +587,4 @@ Trigger event calls the appropriate handler based on the event name.
 
 #### Defined in
 
-[AbstractClient.ts:280](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L280)
+[Client.ts:280](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L280)

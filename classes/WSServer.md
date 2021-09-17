@@ -4,7 +4,7 @@ WebSocket server implementation.
 
 ## Hierarchy
 
-- `AbstractServer`
+- `Server`
 
   ↳ **`WSServer`**
 
@@ -22,25 +22,25 @@ WebSocket server implementation.
 
 #### Overrides
 
-AbstractServer.constructor
+Server.constructor
 
 #### Defined in
 
-[WSServer.ts:16](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L16)
+[WSServer.ts:16](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L16)
 
 ## Properties
 
 ### clients
 
-• **clients**: `AbstractClient`[]
+• **clients**: `Client`[]
 
 #### Inherited from
 
-AbstractServer.clients
+Server.clients
 
 #### Defined in
 
-[AbstractServer.ts:15](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L15)
+[Server.ts:15](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L15)
 
 ___
 
@@ -54,11 +54,11 @@ ___
 
 #### Inherited from
 
-AbstractServer.eventHandlers
+Server.eventHandlers
 
 #### Defined in
 
-[AbstractServer.ts:13](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L13)
+[Server.ts:13](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L13)
 
 ___
 
@@ -68,11 +68,11 @@ ___
 
 #### Inherited from
 
-AbstractServer.isClosed
+Server.isClosed
 
 #### Defined in
 
-[AbstractServer.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L14)
+[Server.ts:14](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L14)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[WSServer.ts:13](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L13)
+[WSServer.ts:13](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L13)
 
 ___
 
@@ -92,11 +92,11 @@ ___
 
 #### Inherited from
 
-AbstractServer.serverOptions
+Server.serverOptions
 
 #### Defined in
 
-[AbstractServer.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L12)
+[Server.ts:12](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L12)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[WSServer.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L14)
+[WSServer.ts:14](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L14)
 
 ## Methods
 
@@ -120,7 +120,7 @@ Performs all operations involved in registering a new client connection.
 
 | Name | Type |
 | :------ | :------ |
-| `client` | `AbstractClient` |
+| `client` | `Client` |
 
 #### Returns
 
@@ -128,11 +128,11 @@ Performs all operations involved in registering a new client connection.
 
 #### Inherited from
 
-AbstractServer.addClient
+Server.addClient
 
 #### Defined in
 
-[AbstractServer.ts:119](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L119)
+[Server.ts:119](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L119)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[WSServer.ts:83](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L83)
+[WSServer.ts:83](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L83)
 
 ___
 
@@ -168,11 +168,11 @@ Close listener and all accepted socket clients.
 
 #### Inherited from
 
-AbstractServer.close
+Server.close
 
 #### Defined in
 
-[AbstractServer.ts:35](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L35)
+[Server.ts:35](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L35)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-[WSServer.ts:88](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L88)
+[WSServer.ts:88](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L88)
 
 ___
 
@@ -208,11 +208,11 @@ Listens for connections and yields connected client sockets.
 
 #### Inherited from
 
-AbstractServer.listen
+Server.listen
 
 #### Defined in
 
-[AbstractServer.ts:28](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L28)
+[Server.ts:28](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L28)
 
 ___
 
@@ -234,11 +234,11 @@ Event handler triggered when server has closed together with all its client sock
 
 #### Inherited from
 
-AbstractServer.onClose
+Server.onClose
 
 #### Defined in
 
-[AbstractServer.ts:71](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L71)
+[Server.ts:71](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L71)
 
 ___
 
@@ -262,11 +262,11 @@ A Client object is passed as argument to fn() of the instance type this.SocketCl
 
 #### Inherited from
 
-AbstractServer.onConnection
+Server.onConnection
 
 #### Defined in
 
-[AbstractServer.ts:51](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L51)
+[Server.ts:51](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L51)
 
 ___
 
@@ -290,11 +290,11 @@ An error object is passed as argument to fn().
 
 #### Inherited from
 
-AbstractServer.onError
+Server.onError
 
 #### Defined in
 
-[AbstractServer.ts:62](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L62)
+[Server.ts:62](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L62)
 
 ___
 
@@ -310,11 +310,11 @@ Overrides server close procedure.
 
 #### Overrides
 
-AbstractServer.serverClose
+Server.serverClose
 
 #### Defined in
 
-[WSServer.ts:74](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L74)
+[WSServer.ts:74](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L74)
 
 ___
 
@@ -330,11 +330,11 @@ Internal close event implementation.
 
 #### Inherited from
 
-AbstractServer.serverClosed
+Server.serverClosed
 
 #### Defined in
 
-[AbstractServer.ts:109](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L109)
+[Server.ts:109](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L109)
 
 ___
 
@@ -350,11 +350,11 @@ Specifies how the server gets initialized, then creates the server with the spec
 
 #### Overrides
 
-AbstractServer.serverCreate
+Server.serverCreate
 
 #### Defined in
 
-[WSServer.ts:24](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L24)
+[WSServer.ts:24](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L24)
 
 ___
 
@@ -376,11 +376,11 @@ Internal error event implementation.
 
 #### Inherited from
 
-AbstractServer.serverError
+Server.serverError
 
 #### Defined in
 
-[AbstractServer.ts:102](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractServer.ts#L102)
+[Server.ts:102](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Server.ts#L102)
 
 ___
 
@@ -397,8 +397,8 @@ Assumes the server is instantiated during object creation.
 
 #### Overrides
 
-AbstractServer.serverListen
+Server.serverListen
 
 #### Defined in
 
-[WSServer.ts:51](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/WSServer.ts#L51)
+[WSServer.ts:51](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/WSServer.ts#L51)

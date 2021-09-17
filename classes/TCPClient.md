@@ -4,7 +4,7 @@ TCP client socket implementation.
 
 ## Hierarchy
 
-- `AbstractClient`
+- `Client`
 
   ↳ **`TCPClient`**
 
@@ -23,11 +23,11 @@ TCP client socket implementation.
 
 #### Overrides
 
-AbstractClient.constructor
+Client.constructor
 
 #### Defined in
 
-[TCPClient.ts:14](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L14)
+[TCPClient.ts:14](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L14)
 
 ## Properties
 
@@ -37,11 +37,11 @@ AbstractClient.constructor
 
 #### Inherited from
 
-AbstractClient.clientOptions
+Client.clientOptions
 
 #### Defined in
 
-[AbstractClient.ts:10](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L10)
+[Client.ts:10](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L10)
 
 ___
 
@@ -55,11 +55,11 @@ ___
 
 #### Inherited from
 
-AbstractClient.eventHandlers
+Client.eventHandlers
 
 #### Defined in
 
-[AbstractClient.ts:11](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L11)
+[Client.ts:11](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L11)
 
 ___
 
@@ -69,11 +69,11 @@ ___
 
 #### Inherited from
 
-AbstractClient.isClosed
+Client.isClosed
 
 #### Defined in
 
-[AbstractClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L12)
+[Client.ts:12](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L12)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[TCPClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L12)
+[TCPClient.ts:12](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L12)
 
 ## Methods
 
@@ -99,11 +99,11 @@ Close socket.
 
 #### Inherited from
 
-AbstractClient.close
+Client.close
 
 #### Defined in
 
-[AbstractClient.ts:58](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L58)
+[Client.ts:58](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L58)
 
 ___
 
@@ -119,11 +119,11 @@ Connect to server.
 
 #### Inherited from
 
-AbstractClient.connect
+Client.connect
 
 #### Defined in
 
-[AbstractClient.ts:24](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L24)
+[Client.ts:24](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L24)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[TCPClient.ts:133](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L133)
+[TCPClient.ts:133](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L133)
 
 ___
 
@@ -159,11 +159,11 @@ local IP address
 
 #### Overrides
 
-AbstractClient.getLocalAddress
+Client.getLocalAddress
 
 #### Defined in
 
-[TCPClient.ts:26](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L26)
+[TCPClient.ts:26](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L26)
 
 ___
 
@@ -179,11 +179,11 @@ local port
 
 #### Overrides
 
-AbstractClient.getLocalPort
+Client.getLocalPort
 
 #### Defined in
 
-[TCPClient.ts:53](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L53)
+[TCPClient.ts:53](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L53)
 
 ___
 
@@ -199,11 +199,11 @@ remote IP address
 
 #### Overrides
 
-AbstractClient.getRemoteAddress
+Client.getRemoteAddress
 
 #### Defined in
 
-[TCPClient.ts:35](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L35)
+[TCPClient.ts:35](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L35)
 
 ___
 
@@ -219,11 +219,11 @@ remote port
 
 #### Overrides
 
-AbstractClient.getRemotePort
+Client.getRemotePort
 
 #### Defined in
 
-[TCPClient.ts:44](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L44)
+[TCPClient.ts:44](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L44)
 
 ___
 
@@ -245,11 +245,11 @@ Unhook handler for close event.
 
 #### Inherited from
 
-AbstractClient.offClose
+Client.offClose
 
 #### Defined in
 
-[AbstractClient.ts:141](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L141)
+[Client.ts:141](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L141)
 
 ___
 
@@ -271,11 +271,11 @@ Unhook handler for connection event.
 
 #### Inherited from
 
-AbstractClient.offConnect
+Client.offConnect
 
 #### Defined in
 
-[AbstractClient.ts:121](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L121)
+[Client.ts:121](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L121)
 
 ___
 
@@ -297,11 +297,11 @@ Unhook handler for incoming data.
 
 #### Inherited from
 
-AbstractClient.offData
+Client.offData
 
 #### Defined in
 
-[AbstractClient.ts:101](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L101)
+[Client.ts:101](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L101)
 
 ___
 
@@ -323,11 +323,11 @@ Unhook handler for socket errors.
 
 #### Inherited from
 
-AbstractClient.offError
+Client.offError
 
 #### Defined in
 
-[AbstractClient.ts:82](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L82)
+[Client.ts:82](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L82)
 
 ___
 
@@ -349,11 +349,11 @@ User hook for close event.
 
 #### Inherited from
 
-AbstractClient.onClose
+Client.onClose
 
 #### Defined in
 
-[AbstractClient.ts:131](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L131)
+[Client.ts:131](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L131)
 
 ___
 
@@ -375,11 +375,11 @@ User hook for connection event.
 
 #### Inherited from
 
-AbstractClient.onConnect
+Client.onConnect
 
 #### Defined in
 
-[AbstractClient.ts:111](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L111)
+[Client.ts:111](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L111)
 
 ___
 
@@ -401,11 +401,11 @@ User hook for incoming data.
 
 #### Inherited from
 
-AbstractClient.onData
+Client.onData
 
 #### Defined in
 
-[AbstractClient.ts:91](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L91)
+[Client.ts:91](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L91)
 
 ___
 
@@ -427,11 +427,11 @@ User hook for socket errors.
 
 #### Inherited from
 
-AbstractClient.onError
+Client.onError
 
 #### Defined in
 
-[AbstractClient.ts:72](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L72)
+[Client.ts:72](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L72)
 
 ___
 
@@ -455,11 +455,11 @@ Send buffer on socket.
 
 #### Inherited from
 
-AbstractClient.send
+Client.send
 
 #### Defined in
 
-[AbstractClient.ts:43](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L43)
+[Client.ts:43](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L43)
 
 ___
 
@@ -481,11 +481,11 @@ Send string on socket.
 
 #### Inherited from
 
-AbstractClient.sendString
+Client.sendString
 
 #### Defined in
 
-[AbstractClient.ts:33](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L33)
+[Client.ts:33](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L33)
 
 ___
 
@@ -501,11 +501,11 @@ Defines the steps to be performed during close.
 
 #### Overrides
 
-AbstractClient.socketClose
+Client.socketClose
 
 #### Defined in
 
-[TCPClient.ts:127](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L127)
+[TCPClient.ts:127](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L127)
 
 ___
 
@@ -527,11 +527,11 @@ Base close event procedure responsible for triggering the close event.
 
 #### Inherited from
 
-AbstractClient.socketClosed
+Client.socketClosed
 
 #### Defined in
 
-[AbstractClient.ts:199](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L199)
+[Client.ts:199](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L199)
 
 ___
 
@@ -547,11 +547,11 @@ Specifies how the socket gets initialized and created, then establishes a connec
 
 #### Overrides
 
-AbstractClient.socketConnect
+Client.socketConnect
 
 #### Defined in
 
-[TCPClient.ts:62](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L62)
+[TCPClient.ts:62](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L62)
 
 ___
 
@@ -567,11 +567,11 @@ Base connect event procedure responsible for triggering the connect event.
 
 #### Inherited from
 
-AbstractClient.socketConnected
+Client.socketConnected
 
 #### Defined in
 
-[AbstractClient.ts:222](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L222)
+[Client.ts:222](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L222)
 
 ___
 
@@ -593,11 +593,11 @@ Base data event procedure responsible for triggering the data event.
 
 #### Inherited from
 
-AbstractClient.socketData
+Client.socketData
 
 #### Defined in
 
-[AbstractClient.ts:210](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L210)
+[Client.ts:210](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L210)
 
 ___
 
@@ -619,11 +619,11 @@ Base error event procedure responsible for triggering the error event.
 
 #### Inherited from
 
-AbstractClient.socketError
+Client.socketError
 
 #### Defined in
 
-[AbstractClient.ts:232](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/AbstractClient.ts#L232)
+[Client.ts:232](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/Client.ts#L232)
 
 ___
 
@@ -639,11 +639,11 @@ Specifies hooks to be called as part of the connect procedure.
 
 #### Overrides
 
-AbstractClient.socketHook
+Client.socketHook
 
 #### Defined in
 
-[TCPClient.ts:104](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L104)
+[TCPClient.ts:104](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L104)
 
 ___
 
@@ -665,8 +665,8 @@ Defines how data gets written to the socket.
 
 #### Overrides
 
-AbstractClient.socketSend
+Client.socketSend
 
 #### Defined in
 
-[TCPClient.ts:118](https://github.com/bashlund/pocket-sockets/blob/a9721cb/src/TCPClient.ts#L118)
+[TCPClient.ts:118](https://github.com/bashlund/pocket-sockets/blob/037fd3e/src/TCPClient.ts#L118)
